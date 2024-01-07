@@ -1,1 +1,0 @@
-Welcome to Prochaine Station's development blog!
